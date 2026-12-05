@@ -1,0 +1,38 @@
+[
+    {
+        "price": 1200,
+        "name": "Mouse",
+        "quantity": 10,
+        "total": 12000
+    },
+    {
+        "price": 1800,
+        "name": "Headset",
+        "quantity": 4,
+        "total": 7200
+    },
+    {
+        "price": 4500,
+        "name": "Monitor",
+        "quantity": 2,
+        "total": 9000
+    },
+    {
+        "price": 500,
+        "name": "Mousepad",
+        "quantity": 15,
+        "total": 7500
+    },
+    {
+        "price": 1900,
+        "name": "USB-C Hub",
+        "quantity": 7,
+        "total": 13300
+    },
+    {
+        "price": 2700,
+        "name": "Laptop Stand",
+        "quantity": 3,
+        "total": 8100
+    }
+]
